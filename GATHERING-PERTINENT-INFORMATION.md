@@ -103,3 +103,8 @@ shrink wrap or repair holes.
 1. Food Wrap Dispenser - Cling Film Dispenser : 
 
 In this semiautomatic model of food wrapping the shrinking technique is used. First wrapping the thin film on the product on stainless steel preparation tray and then cutting the film using heat resistant hot Teflon cutter. After that the wrapped product is placed on warming plate, ensuring proper packaging. The film is made to be fixed in a holder with steel roller.
+
+1. Modular 50 Semi-Automatic L-Sealer
+The machine simultaneously packs and seal the intended product, but still it is semiautomatic model, since
+input of product requires man power. The machine uses shrink and stretch methods. Even it has load
+sensors.
