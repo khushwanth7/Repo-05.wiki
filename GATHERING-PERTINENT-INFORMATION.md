@@ -27,7 +27,18 @@ commonly used in packaging so we will not go into much detail. Some
 great sources for electrical shrink tubing are Grainger and more
 locally  Autozone .
 
-![IMAGE](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLi2zQ93Ez01wuB9EdphZxk8Y_A1SR56qCXAk5lSaT0gGzZta7Kw)
+![IMAGE](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLi2zQ93Ez01wuB9EdphZxk8Y_A1SR56qCXAk5lSaT0gGzZta7Kw)      ![IMAGE](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9oqIz90sZ8dewyXwYGTowV_N0k1Wd1wRFx8eTFfcVU_uMafhM)
+
+## Shrink Banding
+
+ Shrink banding is another form of tubing or sleeve except
+much smaller. Most people are familiar with shrink banding as a safety seal
+wrapped around over-the-counter medicines and toiletries. Shrink banding
+is often made from a PVC shrink wrap and requires a low shrink
+temperature. Shrink banding often comes with easy-to-open perforations.
+Most shrink banding is custom made to fit the specific bottle being
+packaged, but some companies do stock a lot of different banding sizes. 
+
 
 ## Some projects related to plastic wrapping machines:
 
