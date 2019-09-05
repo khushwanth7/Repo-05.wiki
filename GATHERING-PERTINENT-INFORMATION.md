@@ -88,7 +88,7 @@ wound shrink wraps is a Polyethylene single wound shrink wrap. Single
 wound polyethylene rolls are very commonly used with high-speed shrink
 bundlers for packaging water and a variety of other liquids.
 
- Shrink Tape
+2. Shrink Tape
 
  Shrink tape is often used in place of electrical shrink tubing.
 Users often wrap electrical wires with shrink tape and apply heat to them to
