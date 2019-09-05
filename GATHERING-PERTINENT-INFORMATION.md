@@ -40,6 +40,7 @@ Most shrink banding is custom made to fit the specific bottle being
 packaged, but some companies do stock a lot of different banding sizes. 
 
 
+
 ## Some projects related to plastic wrapping machines:
 
 1. Food Wrap Dispenser - Cling Film Dispenser : 
