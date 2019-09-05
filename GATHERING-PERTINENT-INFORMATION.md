@@ -26,7 +26,7 @@ made from a seamless, very thick polyolefin. Electrical shrink tubing is not
 commonly used in packaging so we will not go into much detail. Some
 great sources for electrical shrink tubing are Grainger and more
 locally  Autozone .
-
+![IMAGE]()
 ## Some projects related to plastic wrapping machines:
 
 1. Food Wrap Dispenser - Cling Film Dispenser : 
