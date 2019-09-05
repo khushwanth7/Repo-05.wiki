@@ -9,6 +9,9 @@ clear or printed. They form a cover around your item which is sealed using heat.
 applied around the product by using any source of heat, which usually includes a heat gun or
 a heat shrink tunnel.
 
+![IMAGE](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8ULjbbUOIiimJ5BbYBt7at_hCNdXSoZpHGS5PGbXQI8M8-Oe-5g)
+![IMAGE](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTX4xlCpbdaLNmb9HwlvLESXCC3TPHQveQwvQ-0gx8wx0AXLPJj)
+
 ## Why shrink wrapping is better than other techniques?
 
 Shrink wrapping is type of wrapping, a packaging machinery, in which we wrap intended item with thin thermoplastic film, often by automated equipment. It is then heated by a heat gun or sent through a shrink tunnel or oven for shrinking. As we heat, the shrink film will get attached to the intended item and ensures proper and safe package. Not only shrink method is easy to handle but also it is cost effective technique, which can be used for packaging of every type of products
@@ -48,6 +51,8 @@ enclosed sides and one open side. Users insert a product inside the bag,
 seal the open end and apply heat. Shrink bags are most commonly
 available in PVC, but we offer PVC and food grade polyolefin shrink bags.
 
+![IMAGE](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTE2wU3t6kKqPEVMUMkR44-4HP_LVmaAUXTLZ9xcQfpt31CNe2a)
+
 ## Shrink Sleeves
 
 Another very common type of shrink wrap for retail
@@ -56,14 +61,8 @@ brand products. Shrink sleeves often have a lower maximum shrink rate to
 keep from distorting printing. Preparing plates and design mockups can
 often be extensive as well as meeting required product minimums.
 
-## Centerfold Shrink Wrap
+![IMAGE](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjBaEIHf5AOw_273-aKJwcmh8XmfXcUtbEVitj9GUswO1IR8B4)
 
- One of the most common types of shrink wrap for
-retail packaging. Centerfold shrink wrap is folded in half length-ways and
-placed on a roll. This allows users to slide the product being wrapped
-between the film, seal the open ends, and then apply heat. Centerfold
-shrink wrap is most commonly made from PVC and Polyolefin. Some
-suppliers do offer a Polyethylene centerfold shrink film.
 
 ## Industrial Shrink Wrap
 
@@ -77,6 +76,8 @@ to 20 Mils. Several online companies offer Industrial grade shrink wrap.
 Here are a couple of companies to check out if interested in industrial
 shrink wrap: Dr Shrink and Big Shrink.
 
+![IMAGE](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXC-g-LSk8OWXi_qCk8VRD-iW2xz9Ewuw9CUTiSZobpwCN_X4QlQ)
+
 1. Single Wound Shrink Wrap
 
 Single wound shrink wrap is an industry term
@@ -88,6 +89,8 @@ wound shrink wraps is a Polyethylene single wound shrink wrap. Single
 wound polyethylene rolls are very commonly used with high-speed shrink
 bundlers for packaging water and a variety of other liquids.
 
+![IMAGE](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUGE6bSqgtouTV3R6d3IHEKGBjYBwQd3EUzCv-rBXu6R59Uknx)
+
 2. Shrink Tape
 
  Shrink tape is often used in place of electrical shrink tubing.
@@ -98,13 +101,20 @@ Another form of shrink tape is used for Industrial shrink wrap mentioned
 above. The shrink tape is often used to connect two sheets of industrial
 shrink wrap or repair holes.
 
+![IMAGE](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOvwyH8Tf41hcIUEYIRcexwOEQqjFGffSxcSPdy7dg-gPy1RCUWg)
+
 ## Some projects related to plastic wrapping machines:
 
 1. Food Wrap Dispenser - Cling Film Dispenser : 
 
 In this semiautomatic model of food wrapping the shrinking technique is used. First wrapping the thin film on the product on stainless steel preparation tray and then cutting the film using heat resistant hot Teflon cutter. After that the wrapped product is placed on warming plate, ensuring proper packaging. The film is made to be fixed in a holder with steel roller.
 
-1. Modular 50 Semi-Automatic L-Sealer
+
+![IMAGE](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4J7Tv9TMZa0Hbui5uYn5YzmTilJ5qwniBDTG7Zk8cmY_pFXIN)
+
+2. Modular 50 Semi-Automatic L-Sealer
 The machine simultaneously packs and seal the intended product, but still it is semiautomatic model, since
 input of product requires man power. The machine uses shrink and stretch methods. Even it has load
 sensors.
+
+![IMAGE](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSh-IDiMcQywmxHybzSibEsPQsGep0AFCFXGDjINy2jDP8tozwl)
