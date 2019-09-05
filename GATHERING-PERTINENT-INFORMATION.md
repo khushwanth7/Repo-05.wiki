@@ -48,6 +48,55 @@ enclosed sides and one open side. Users insert a product inside the bag,
 seal the open end and apply heat. Shrink bags are most commonly
 available in PVC, but we offer PVC and food grade polyolefin shrink bags.
 
+## Shrink Sleeves
+
+Another very common type of shrink wrap for retail
+packaging. Shrink sleeves are often printed on and placed over bottles to
+brand products. Shrink sleeves often have a lower maximum shrink rate to
+keep from distorting printing. Preparing plates and design mockups can
+often be extensive as well as meeting required product minimums.
+
+## Centerfold Shrink Wrap
+
+ One of the most common types of shrink wrap for
+retail packaging. Centerfold shrink wrap is folded in half length-ways and
+placed on a roll. This allows users to slide the product being wrapped
+between the film, seal the open ends, and then apply heat. Centerfold
+shrink wrap is most commonly made from PVC and Polyolefin. Some
+suppliers do offer a Polyethylene centerfold shrink film.
+
+## Industrial Shrink Wrap
+
+ Industrial and Marine shrink wrap is often very
+thick heat shrink wrap made to wrap large objects. One of the most
+common uses for industrial shrink wrap is the winterization of boats.
+Industrial shrink wrap can cover and protect boats and other objects during
+harsh winter months. Industrial shrink wrap is often made from
+Polyethylene or Polypropylene. Thicknesses often start at 6 Mils and go up
+to 20 Mils. Several online companies offer Industrial grade shrink wrap.
+Here are a couple of companies to check out if interested in industrial
+shrink wrap: Dr Shrink and Big Shrink.
+
+1. Single Wound Shrink Wrap
+
+Single wound shrink wrap is an industry term
+that means a lay flat shrink wrap. It is simply wound onto the roll flat instead
+of centerfold. Single wound PVC and Polyolefin shrink wrap are very
+difficult to find these days. Most packaging machines are made for
+centerfold PVC or Polyolefin shrink wrap. One of the most common single
+wound shrink wraps is a Polyethylene single wound shrink wrap. Single
+wound polyethylene rolls are very commonly used with high-speed shrink
+bundlers for packaging water and a variety of other liquids.
+
+ Shrink Tape
+
+ Shrink tape is often used in place of electrical shrink tubing.
+Users often wrap electrical wires with shrink tape and apply heat to them to
+shrink and fit wires. Shrink tape is often used to connect multiple wires
+together.
+Another form of shrink tape is used for Industrial shrink wrap mentioned
+above. The shrink tape is often used to connect two sheets of industrial
+shrink wrap or repair holes.
 
 ## Some projects related to plastic wrapping machines:
 
