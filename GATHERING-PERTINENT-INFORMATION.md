@@ -2,9 +2,30 @@
 
 In this changing world everything comes as a packed material. Even pen, pencil, nuts, bolts, papers, sheets, even food items are packed. As plastic have a major role in all aspects of life today, we opt for plastic wrapping. So this project is related to making a plastic wrapping machine. Among the specialized plastic packaging systems, shrink packaging (or commonly known as shrink wrapping) and stretch wrapping are very common and widely used
 
+## WHAT IS PLASTIC WRAPPING ? (ALSO CALLED SHRINK WRAPPING)
+
+Shrink wrapping means covering any product with a plastic film. These films can be either
+clear or printed. They form a cover around your item which is sealed using heat. Heat is
+applied around the product by using any source of heat, which usually includes a heat gun or
+a heat shrink tunnel.
+
 ## Why shrink wrapping is better than other techniques?
 
 Shrink wrapping is type of wrapping, a packaging machinery, in which we wrap intended item with thin thermoplastic film, often by automated equipment. It is then heated by a heat gun or sent through a shrink tunnel or oven for shrinking. As we heat, the shrink film will get attached to the intended item and ensures proper and safe package. Not only shrink method is easy to handle but also it is cost effective technique, which can be used for packaging of every type of products
+
+## TYPES OF PLASTIC WRAPPING
+### Shrink Tubing
+ The main difference between shrink tubing and shrink
+sleeves is shrink tubing is often on a continuous roll. Shrink sleeves are
+pre-cut to fit the product being packaged. Shrink tubing is often made from
+PVC of Polyethylene. Tubing made from PVC is often used for retail
+packaging longer objects, while polyethylene tubing is often used for
+packaging cases of liquids and canned products.
+Another common use for shrink tubing is electrical shrink tubing. It is often
+made from a seamless, very thick polyolefin. Electrical shrink tubing is not
+commonly used in packaging so we will not go into much detail. Some
+great sources for electrical shrink tubing are Grainger and more
+locally  Autozone .
 
 ## Some projects related to plastic wrapping machines:
 
