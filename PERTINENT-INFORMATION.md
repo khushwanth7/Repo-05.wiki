@@ -30,8 +30,9 @@ commonly used in packaging so we will not go into much detail. Some
 great sources for electrical shrink tubing are Grainger and more
 locally  Autozone .
 
-![IMAGE](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLi2zQ93Ez01wuB9EdphZxk8Y_A1SR56qCXAk5lSaT0gGzZta7Kw)      ![IMAGE](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9oqIz90sZ8dewyXwYGTowV_N0k1Wd1wRFx8eTFfcVU_uMafhM)
+![IMAGE](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLi2zQ93Ez01wuB9EdphZxk8Y_A1SR56qCXAk5lSaT0gGzZta7Kw)
 
+      
 ## Shrink Banding
 
  Shrink banding is another form of tubing or sleeve except
@@ -43,7 +44,7 @@ Most shrink banding is custom made to fit the specific bottle being
 packaged, but some companies do stock a lot of different banding sizes. 
 
 !![IMAGE](https://github.com/khushwanth7/Repo-05/blob/master/P3.jfif)
-
+![IMAGE](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9oqIz90sZ8dewyXwYGTowV_N0k1Wd1wRFx8eTFfcVU_uMafhM)
 ## Shrink Bags
 
  Shrink bags are very easy to describe. They have three
