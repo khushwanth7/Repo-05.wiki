@@ -1,14 +1,14 @@
 |QUESTIONS|ANSWERS|OBJECTIVE(O)\CONSTRAINTS(C)\FUNCTIONS(F)|
 |---------|-------|----------------------------------------|
 |What should be the cost of plastic wrapping machine|Below 5000|C|
-|How Many Boxes Should Be Packed At Once|1| C|
+|How Many Boxes Should Be Packed At Once|2| C|
 |Do You Want Flexibility In Size Adjustment Of Wrap|Yes|F|
 |Do Want The Machine To Be Automatic (or) Manuel|Automatic|F|
 |What Size Should Your Machine Be|2ft*2ft|C|
 |Do You Need Power Backup|Yes|F|
 |Do You Want The Fixed Machine Or Mobile Machine|Fixed|O|
 |Do You Want The Machine To send Notification After Completion Of Packing|   |F|
-|Do You Want The Machine To Send Notification To Your Mobile|   |F| 
+|Do You Want An Storage To keep Plastic Wrap |   || 
 |How Much Time Should The Machine Take To Complete Packing|   |C|
 |Should The Machine Be Interactive With The Person Operating|  |O| 
 
@@ -20,10 +20,12 @@
 |03|It Should Be Highly Durable|
 |04|It Should Be Interactive|
 
-|SI.NO|USER FRIENDLY|SAFTEY|INTERACTIVE|DURABLE|SCORE|
-|-----|-------------|------|-----------|-------|-----|
-
-
+|OBJECTIVE|USER FRIENDLY|SAFTEY|INTERACTIVE|DURABLE|SCORE|
+|---------|-------------|------|-----------|-------|-----|
+|USER FRIENDLY|***|1|0|1|2|
+|SAFETY|1|***|1|1|3|
+|INTERACTIVE|0|1|***|1|2|
+|DURABLE|1|0|1|***|2|
 
 
 ## Problem Definition Version 1.1(Basic Definition)
