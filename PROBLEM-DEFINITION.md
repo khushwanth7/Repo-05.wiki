@@ -20,8 +20,12 @@
 |03|It Should Be Highly Durable|
 |04|It Should Be Interactive|
 
-|SI.NO|USER FRIENDLY|SAFTEY|INTERACTIVE|DURABLE|
-|-----|-------------|------|-----------|-------|
+|SI.NO|USER FRIENDLY|SAFTEY|INTERACTIVE|DURABLE|SCORE|
+|-----|-------------|------|-----------|-------|-----|
+
+
+
+
 ## Problem Definition Version 1.1(Basic Definition)
 
 Build A Plastic Wrapping Machine Which Is User Friendly,Safe,Hilghly Durable And It Should Be Interactive With The User.
