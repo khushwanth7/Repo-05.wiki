@@ -2,9 +2,9 @@
 
 |SI.NO|NAME|USN NUMBER|MOBILE NO|EMAIL ID|
 |-----|----|----------|---------|--------|
-|01|PRAKASH|
-|02|YASH|
-|03|YOGITHA|
+|01|PRAKASH|01FE19BME211|7996624004|vp116rnpbs@gmail.com|
+|02|YASH|01FE19BAR035|9148140789|yashborkar07@gmail.com|
+|03|YOGITHA|01FE19BAR025|9606140325|badigannavaryagitha@gmail.com
 |04|KHUSHWANTH|01FE19BAR19037|9845394372|ushachandru.mv@gmail.com|
 
 ## NEED STATEMENT
