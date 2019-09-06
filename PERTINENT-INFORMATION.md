@@ -44,7 +44,7 @@ Most shrink banding is custom made to fit the specific bottle being
 packaged, but some companies do stock a lot of different banding sizes. 
 
 !![IMAGE](https://github.com/khushwanth7/Repo-05/blob/master/P3.jfif)
-![IMAGE](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9oqIz90sZ8dewyXwYGTowV_N0k1Wd1wRFx8eTFfcVU_uMafhM)
+
 ## Shrink Bags
 
  Shrink bags are very easy to describe. They have three
