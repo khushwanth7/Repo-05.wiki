@@ -7,3 +7,7 @@
 |What Size Should Your Machine Be|2ft*2ft|O|
 |Do You Need Power Backup|Yes|F|
 |Do You Want The Fixed Machine Or Mobile Machine|Fixed|O|
+|Do You Want The Machine To send Notification After Completion Of Packing|   |F|
+|Do You Want The Machine To Send Notification To Your Mobile|   |F| 
+|How Much Time Should The Machine Take To Complete Packing|   |C|
+|Should The Machine Be Interactive With The Person Operating|  |O| 
