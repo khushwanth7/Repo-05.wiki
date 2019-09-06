@@ -118,3 +118,15 @@ input of product requires man power. The machine uses shrink and stretch methods
 sensors.
 
 ![IMAGE](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSh-IDiMcQywmxHybzSibEsPQsGep0AFCFXGDjINy2jDP8tozwl)
+
+
+### LINKS RELATED TO PROJECT
+
+https://en.wikipedia.org/wiki/Packaging_machinery
+
+https://en.wikipedia.org/wiki/Shrink_wrap
+
+https://encyclopedia2.thefreedictionary.com/Wrapping+Machine
+
+https://www.ppma.co.uk/ppma/machinery-finder/machinery-explained/wrapping-machines.html
+
