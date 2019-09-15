@@ -10,7 +10,8 @@
 |User input(Data)|Plastic wrapped box|
 |Plastic wrap(raw material)|Notification|
 
-!
+
+![](https://github.com/khushwanth7/Repo-05/blob/master/Presentation1%20-%20PowerPoint%2015-09-2019%2013_55_36%20(2).png)
 
 
 ## MORPHOLOGICAL CHART
