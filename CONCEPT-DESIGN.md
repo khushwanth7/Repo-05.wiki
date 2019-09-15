@@ -1,6 +1,6 @@
 ## PROBLEM DEFINITION
 
-### 
+### Build a plastic wrapping machine which is user friendly,safe,hilghly durable and it should be interactive with the user and all this should happen within 5000 and within area of 1ft*1ft and the machine should have power back.
 
 ## MORPHOLOGICAL CHART
 |Si.No|Function|Mean1|Mean2|Mean3|Mean4|
