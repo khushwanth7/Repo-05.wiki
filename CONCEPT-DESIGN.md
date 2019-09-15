@@ -57,7 +57,7 @@ Placing the box
 
 ## GLASS BOX
 
-!
+![](https://github.com/khushwanth7/Repo-05/blob/master/GB.jpeg)
 
 ## MORPHOLOGICAL CHART
 |Si.No|Function|Mean1|Mean2|Mean3|Mean4|
