@@ -53,7 +53,11 @@ Placing the box
 
 ## FUNCTION TREE
 
- 
+ ![](https://github.com/khushwanth7/Repo-05/blob/master/FT.jpeg)
+
+## GLASS BOX
+
+!
 
 ## MORPHOLOGICAL CHART
 |Si.No|Function|Mean1|Mean2|Mean3|Mean4|
