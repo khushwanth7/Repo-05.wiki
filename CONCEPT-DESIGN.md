@@ -38,11 +38,22 @@ Switching on the machine
 |Connect the plug to the socket||
 |Switch on the system|Machine starts|
 
-User input
+User Inputs
 
 |User action|System action|
 |-----------|-------------|
-|
+|sets the box size for wrapping|adjusts to the given size|
+
+Placing the box
+
+|User action|System action|
+|-----------|-------------|
+|places the box||
+||Starts wrapping|
+
+## FUNCTION TREE
+
+ 
 
 ## MORPHOLOGICAL CHART
 |Si.No|Function|Mean1|Mean2|Mean3|Mean4|
