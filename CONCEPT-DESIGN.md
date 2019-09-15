@@ -13,6 +13,36 @@
 
 ![](https://github.com/khushwanth7/Repo-05/blob/master/Presentation1%20-%20PowerPoint%2015-09-2019%2013_55_36%20(2).png)
 
+## FUNCTIONS
+
+* Loading plastic wrap
+* Switching on the machine
+* Placing cardboard box
+* Wrapping the box
+
+### Interaction between user and system
+
+Loading plastic wrap
+
+|User action|System action|
+|-----------|-------------|
+|open storage vault||
+|Load plastic wrap||
+||Indicates the quantity of wrap|
+||Notifys the user when it is full| 
+
+Switching on the machine
+
+|User action|system action|
+|-----------|-------------|
+|Connect the plug to the socket||
+|Switch on the system|Machine starts|
+
+User input
+
+|User action|System action|
+|-----------|-------------|
+|
 
 ## MORPHOLOGICAL CHART
 |Si.No|Function|Mean1|Mean2|Mean3|Mean4|
