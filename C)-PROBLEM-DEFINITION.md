@@ -1,10 +1,10 @@
 |QUESTIONS|ANSWERS|OBJECTIVE(O)\CONSTRAINTS(C)\FUNCTIONS(F)|
 |---------|-------|----------------------------------------|
 |What should be the cost of plastic wrapping machine|Below 5000|C|
-|How many boxes should be packed at once|2| C|
+|How many boxes should be packed at once|At least 1| C|
 |Do you want flexibility in size adjustment of wrap|Yes|F|
 |What size should your machine be|1ft*1ft|C|
-|In how many days the machine should be ready|at|F|
+|In how many days the machine should be ready|Maximum 3 months|F|
 |Do you want the fixed machine or mobile machine|Fixed|O|
 |Do you want the machine to send notification after completion of packing|   |F|
 |Do you want an storage to keep Plastic Wrap |  yes|F| 
@@ -35,7 +35,7 @@ Build a plastic wrapping machine which is user friendly,safe and it should be in
 
 * The machine should cost a maximum of 5000
 * The size of the machine should be 1ft*1ft
-* The machine should pack 2 boxes at a time
+* 
 
 ## Problem definition version 1.2
 
@@ -45,7 +45,8 @@ Build a plastic wrapping machine which is user friendly,safe and it should be in
 
 * It should wrap boxes
 * The machine should send notification after packing
+* It should have power backup
 
 ##  Problem definition version 1.3
 
-Build a plastic wrapping machine which is user friendly,safe and it should be interactive with the user and all this should happen within 5000 and within area of 1ft*1ft and the machine should have power back.
+Build a plastic wrapping machine which is user friendly,safe and it should be interactive with the user and all this should happen within 5000 and within area of 1ft*1ft and the machine should have power backup.
