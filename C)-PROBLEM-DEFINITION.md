@@ -6,7 +6,7 @@
 |What size should your machine be|1ft*1ft|C|
 |In how many days the machine should be ready|Maximum 3 months|F|
 |Do you want the fixed machine or mobile machine|Fixed|O|
-|Do you want the machine to send notification after completion of packing|   |F|
+|Do you want the machine to send notification after completion of packing|  Yes |F|
 |Do you want an storage to keep Plastic Wrap |  yes|F| 
 |How much time should the machine take to complete packing|  4-5 min |C|
 |What should be the weight of the machine|3-4 kgs|O| 
