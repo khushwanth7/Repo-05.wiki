@@ -1,7 +1,7 @@
 |QUESTIONS|ANSWERS|OBJECTIVE(O)\CONSTRAINTS(C)\FUNCTIONS(F)|
 |---------|-------|----------------------------------------|
 |What should be the cost of plastic wrapping machine|Below 5000|C|
-|How many boxes should be packed at once|At least 1| C|
+|How many boxes should be packed at once| 1| C|
 |Do you want flexibility in size adjustment of wrap|Yes|F|
 |What size should your machine be|1ft*1ft|C|
 |In how many days the machine should be ready|Maximum 3 months|F|
@@ -35,7 +35,7 @@ Build a plastic wrapping machine which is user friendly,safe and it should be in
 
 * The machine should cost a maximum of 5000
 * The size of the machine should be 1ft*1ft
-* 
+
 
 ## Problem definition version 1.2
 
