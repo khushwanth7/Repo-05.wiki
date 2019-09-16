@@ -45,7 +45,7 @@ Build a plastic wrapping machine which is user friendly,safe and it should be in
 
 * It should wrap boxes
 * The machine should send notification after packing
-* It should have power backup
+* It should be able to hold plastic wrap
 
 ##  Problem definition version 1.3
 
