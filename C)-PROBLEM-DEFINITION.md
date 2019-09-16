@@ -1,51 +1,51 @@
 |QUESTIONS|ANSWERS|OBJECTIVE(O)\CONSTRAINTS(C)\FUNCTIONS(F)|
 |---------|-------|----------------------------------------|
 |What should be the cost of plastic wrapping machine|Below 5000|C|
-|How Many Boxes Should Be Packed At Once|2| C|
-|Do You Want Flexibility In Size Adjustment Of Wrap|Yes|F|
-|What Size Should Your Machine Be|1ft*1ft|C|
-|Do You Need Power Backup|Yes|F|
-|Do You Want The Fixed Machine Or Mobile Machine|Fixed|O|
-|Do You Want The Machine To send Notification After Completion Of Packing|   |F|
-|Do You Want An Storage To keep Plastic Wrap |   || 
-|How Much Time Should The Machine Take To Complete Packing|   |C|
-||  |O| 
-
+|How many boxes should be packed at once|2| C|
+|Do you want flexibility in size adjustment of wrap|Yes|F|
+|What size should your machine be|1ft*1ft|C|
+|In how many days the machine should be ready|at|F|
+|Do you want the fixed machine or mobile machine|Fixed|O|
+|Do you want the machine to send notification after completion of packing|   |F|
+|Do you want an storage to keep Plastic Wrap |  yes|F| 
+|How much time should the machine take to complete packing|  4-5 min |C|
+|What should be the weight of the machine|3-4 kgs|O| 
+|Do you need the machine to be interactive with the user|Yes|O|
 ## OBJECTIVES:
 |SI.NO|OBJECTIVES|
 |-----|----------|
-|01|The Machine Should Be User Friendly|
-|02|It Should Be  Saftey Secured|
-|03|It Should Be Highly Durable|
-|04|It Should Be Interactive|
+|01|The machine should be user friendly|
+|02|It should be saftey secured|
+|03|Labour saving|
+|04|It should be interactive|
 
-|OBJECTIVE|USER FRIENDLY|SAFTEY|INTERACTIVE|DURABLE|SCORE|
+|OBJECTIVE|USER FRIENDLY|SAFTEY|INTERACTIVE|LABOUR SAVING|SCORE|
 |---------|-------------|------|-----------|-------|-----|
 |USER FRIENDLY|***|1|0|1|2|
 |SAFETY|1|***|1|1|3|
 |INTERACTIVE|0|1|***|1|2|
-|DURABLE|1|0|1|***|2|
+|LABOUR SAVING|1|0|1|***|2|
 
 
-## Problem Definition Version 1.1(Basic Definition)
+## Problem definition version 1.1(Basic definition)
 
-Build A Plastic Wrapping Machine Which Is User Friendly,Safe,Hilghly Durable And It Should Be Interactive With The User.
+Build a plastic wrapping machine which is user friendly,safe and it should be interactive with the user.
 
-## Identify The Constraints:
+## Identify the constraints:
 
-* The Machine Should Cost A Maximum Of 5000
-* The Size Of The Machine Should Be 1ft*1ft
-* The Machine Should Pack 2 Boxes At A Time
+* The machine should cost a maximum of 5000
+* The size of the machine should be 1ft*1ft
+* The machine should pack 2 boxes at a time
 
-## Problem Definition Version 1.2
+## Problem definition version 1.2
 
-Build A Plastic Wrapping Machine Which Is User Friendly,Safe,Hilghly Durable And It Should Be Interactive With The User And All This Should Happen Within 5000 And Within Area Of 1ft*1ft.
+Build a plastic wrapping machine which is user friendly,safe and it should be interactive with the user and all this should happen within 5000 and within area of 1ft*1ft.
 
-## Identify The Functions:
+## Identify the functions:
 
-* The Machine Should Have Power Backup
-* The Machine Should Send Notification After Packing
+* It should wrap boxes
+* The machine should send notification after packing
 
-##  Problem Definition Version 1.3
+##  Problem definition version 1.3
 
-Build A Plastic Wrapping Machine Which Is User Friendly,Safe,Hilghly Durable And It Should Be Interactive With The User And All This Should Happen Within 5000 And Within Area Of 2ft*2ft And The Machine Should Have Power Back.
+Build a plastic wrapping machine which is user friendly,safe and it should be interactive with the user and all this should happen within 5000 and within area of 1ft*1ft and the machine should have power back.
