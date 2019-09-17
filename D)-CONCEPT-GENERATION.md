@@ -1,6 +1,6 @@
 ## PROBLEM DEFINITION
 
-### Build a plastic wrapping machine which is user friendly,safe and it should be interactive with the user and all this should happen within 5000 and within area of 1ft*1ft and the machine should have power back.
+### Build a plastic wrapping machine which is user friendly,safe and it should be interactive with the user and all this should happen within 5000 and within area of 1ft*1ft and it should send notification after wrapping.
 
 ## LIST OF INPUTS AND OUTPUTS
 
