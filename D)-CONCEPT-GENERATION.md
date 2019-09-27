@@ -47,7 +47,7 @@ User Inputs
 
 ## FUNCTION TREE
 
- ![](https://github.com/khushwanth7/Repo-05/blob/master/FT.jpeg)
+ !
 
 ## GLASS BOX
 
