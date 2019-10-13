@@ -28,3 +28,18 @@
 |+Score	||15|	 9|	0|	4|
 |-Score||0|19|	0|6|
 |Total|	|15|-10|0|-2|
+
+
+The best design selected is Design 1
+
+## Justification
+
+### Design 1
+|Objective|Score|Justification|
+|---------|-----|-------------|
+|Safety	|+9|Due the usage of grippers there are lesser chance of it falling down|
+|Ease of use|	0|	As that of datum here also we have to load the box manually|
+|Portability|0	|It is not portable as that of datum|
+Use of standard parts|	0|Components used are similar to datum and are easily available|
+|Cost|+6|As mechanism is simple so the cost of construction is less|
+     
