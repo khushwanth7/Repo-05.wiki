@@ -24,3 +24,4 @@
 |Ease of use|8|0|0|Datum|0|
 |Portability|3|	0|+|Datum|0|
 |Use of standard parts|4|0|-|Datum|+|
+|Costs|6|+|--|	Datum|-|
