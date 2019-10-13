@@ -42,4 +42,32 @@ The best design selected is Design 1
 |Portability|0	|It is not portable as that of datum|
 Use of standard parts|	0|Components used are similar to datum and are easily available|
 |Cost|+6|As mechanism is simple so the cost of construction is less|
+
+### Design 2
+|Objective|Score|Justification|
+|---------|-----|-------------|
+|Safety	      |+9|	Due to the metallic rod the box is placed in its position and there are fewer chances of it falling down|
+|Ease of use|	0|	As that of datum here also we have to load the box manually|
+|Portability|-3	|Use of heavy components makes it less portable |
+|Use of standard parts|	-4|	We use rack and pinion gear system which is not easily available|
+|Cost|-12|	Due to use of gear system it becomes expensive|
+
+### Design 3
+|Objective|Score|Justification|
+|---------|-----|-------------|
+|Safety|0|Datum|
+|Ease of use|0|Datum|
+|Portability|0|Datum|
+|Use of standard parts|0|Datum|
+|Cost|0|Datum|
+
+### Design 4
+|Objective|Score|Justification|
+|---------|-----|-------------|
+|Safety	|0|	Safety of the design is as that of datum|
+|Ease of use	|0|	As that of datum here also we have to load the box manually|
+|Portability	|0|	It is not portable as that of datum|
+|Use of standard parts|	+4|	The parts are readily and easily available|
+|Cost|	-6	|The components required are more the cost becomes expensive|
+
      
