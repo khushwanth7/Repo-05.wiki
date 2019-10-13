@@ -15,3 +15,9 @@
 |03|Portability|3|
 |04|use of standard parts|4|
 |05|cost|6|
+
+## PUGH Chart
+
+|Objectives|Weightage|Design 1|Design 2|Design 3|Design 4|
+|----------|---------|--------|--------|--------|--------|
+|Safety	|9|+|+|Datum|0|
