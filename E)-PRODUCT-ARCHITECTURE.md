@@ -73,4 +73,5 @@ Use of standard parts|	0|Components used are similar to datum and are easily ava
 |Use of standard parts|	+4|	The parts are readily and easily available|
 |Cost|	-6	|The components required are more the cost becomes expensive|
 
-     
+     ## CLUSTERING OF SUBSYSTEMS
+
