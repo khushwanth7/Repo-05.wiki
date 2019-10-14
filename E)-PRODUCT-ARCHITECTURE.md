@@ -29,6 +29,9 @@
 |-Score||0|19|	0|6|
 |Total|	|15|-10|0|-2|
 
+DESIGN 1
+
+![](https://github.com/khushwanth7/Repo-05/blob/master/design1.jpeg?raw=true)
 
 The best design selected is Design 1
 
