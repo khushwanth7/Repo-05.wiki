@@ -61,8 +61,8 @@ User Inputs
 |3|Power supply|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVhMbYkLnMg2EgAA4WUVVUympodsT6y5Iu5T0JbQEx6Ux8VF4g)Electricity|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWlCRmTsf_2zefBgSsAKybvZiz4zS8DCb_sfOc6zWdXD7IVXvSNw)Battery|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSD1m4QnKwfmzGaaWNSp-ziCRr085C7dY1GPdfAnKLm3GIx4mJK)Solar battery|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYy8oaTzRbn43Y0YiG6aXBpCMv7JCJposqIrBHFJM82pzu-8KkXw)Battery cells|
 |4|Holding object|Rubber grip![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCtIqhuHdGxNt83GwsbRiV02xwKOEV-7Qww6ocNB5p6VpqvmFW)|Cushion hold![](https://github.com/khushwanth7/Repo-05/blob/master/download%20(1).jfif)|Metallic hold![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQKNbfJK4HBIph7MES0nFKAncjteTcY4tnFyF-Q-XOuskWfwvH)|Suction hold![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFJIvZpS7hBtUPAxxYPg5Lfrc22UdapaRHHPSe0PnVQBMIoD7N)|
 
-##CONCEPTUAL DESIGN
+## CONCEPTUAL DESIGN
 
 ### DESIGN 1
-
+![](https://github.com/khushwanth7/Repo-05/blob/master/design1.jpeg?raw=true)
  
