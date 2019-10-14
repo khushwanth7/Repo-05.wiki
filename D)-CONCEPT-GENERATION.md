@@ -70,7 +70,7 @@ User Inputs
 ![](https://github.com/khushwanth7/Repo-05/blob/master/design.jpeg?raw=true)
 
 ### DESIGN 3
-
+![](https://github.com/khushwanth7/Repo-05/blob/master/design3.jpeg?raw=true)
 
 ### DESIGN 4
 
