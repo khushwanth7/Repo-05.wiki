@@ -66,12 +66,17 @@ User Inputs
 ### DESIGN 1
 ![](https://github.com/khushwanth7/Repo-05/blob/master/design1.jpeg?raw=true)
 
+
+
 ### DESIGN 2
 ![](https://github.com/khushwanth7/Repo-05/blob/master/design.jpeg?raw=true)
+
+
 
 ### DESIGN 3
 ![](https://github.com/khushwanth7/Repo-05/blob/master/design3.jpeg?raw=true)
 
-### DESIGN 4
 
- 
+
+### DESIGN 4
+![](https://github.com/khushwanth7/Repo-05/blob/master/design4.jpeg?raw=true)
