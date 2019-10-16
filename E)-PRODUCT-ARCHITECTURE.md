@@ -33,7 +33,7 @@ DESIGN 1
 
 ![](https://github.com/khushwanth7/Repo-05/blob/master/design1.jpeg?raw=true)
 
-The best design selected is Design 1
+### The best design selected is Design 1
 
 ## Justification
 
