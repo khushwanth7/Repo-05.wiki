@@ -96,7 +96,8 @@ Data interactions: Signals (tactile, acoustic, electrical, visual, etc.) that mu
 Spatial interactions: Geometrical dimensions, degrees of freedom, tolerances and constraints that must be maintained between the subsystems.
 
 1.INPUT UNIT
-| |Wrapping unit|Rotating unit|Notification unit|
+
+|Interactions|Wrapping unit|Rotating unit|Notification unit|
 |-|-------------|-------------|-----------------|
 |Material|Yes|Yes|Yes|
 |Energy|No|No|No|
@@ -104,7 +105,8 @@ Spatial interactions: Geometrical dimensions, degrees of freedom, tolerances and
 |Spatial arrangement|Yes|Yes|No|
 
 2.WRAPPING UNIT
-| |Input unit|Rotating unit|Notification unit|
+
+|Interactions |Input unit|Rotating unit|Notification unit|
 |-|----------|-------------|-----------------|
 |Material|No|Yes|No|
 |Energy|Yes|Yes|Yes|
@@ -112,7 +114,8 @@ Spatial interactions: Geometrical dimensions, degrees of freedom, tolerances and
 |Special arrangement|No|Yes|No|
 
 3.Rotating unit
-| |Input unit|Wrapping unit|Notification unit|
+
+|Interactions|Input unit|Wrapping unit|Notification unit|
 |-|----------|-------------|-----------------|
 |Material|No|No|No|
 |Energy|Yes|Yes|No|
@@ -120,7 +123,8 @@ Spatial interactions: Geometrical dimensions, degrees of freedom, tolerances and
 |Special arrangement|Yes|Yes|No|
 
 4.Notification unit
-| |Input unit|Wrapping unit|Rotating unit|
+
+|Interactions |Input unit|Wrapping unit|Rotating unit|
 |-|----------|-------------|-------------|
 |Material|No|No|No|
 |Energy|Yes|Yes|No|
