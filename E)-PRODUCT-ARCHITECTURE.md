@@ -75,3 +75,54 @@ Use of standard parts|	0|Components used are similar to datum and are easily ava
 
  ## CLUSTERING OF SUBSYSTEMS
 ![](https://github.com/khushwanth7/Repo-05/blob/master/Presentation1%20-%20PowerPoint%2014-10-2019%2021_41_12%20(2).png?raw=true)
+
+## IDENTIFIED LIST OF SUBSYSTEMS
+
+1. User choice unit (INPUT UNIT)
+2. Wrapping unit
+3. Rotating unit
+4. Notification unit
+
+## SYSTEM INTERACTION DETAILS TABLE
+
+Interaction details:
+
+Material interactions: Solids, Liquids and gases that flow from one subsystem to next.
+
+Energy interactions: Energies that must be transmitted or shielded between subsystems.
+
+Data interactions: Signals (tactile, acoustic, electrical, visual, etc.) that must be processed from one sub system to the next.
+
+Spatial interactions: Geometrical dimensions, degrees of freedom, tolerances and constraints that must be maintained between the subsystems.
+
+1.INPUT UNIT
+| |Wrapping unit|Rotating unit|Notification unit|
+|-|-------------|-------------|-----------------|
+|Material|Yes|Yes|Yes|
+|Energy|No|No|No|
+|Data|No|No|No|
+|Spatial arrangement|Yes|Yes|No|
+
+2.WRAPPING UNIT
+| |Input unit|Rotating unit|Notification unit|
+|-|----------|-------------|-----------------|
+|Material|No|Yes|No|
+|Energy|Yes|Yes|Yes|
+|Data|No|No|No|
+|Special arrangement|No|Yes|No|
+
+3.Rotating unit
+| |Input unit|Wrapping unit|Notification unit|
+|-|----------|-------------|-----------------|
+|Material|No|No|No|
+|Energy|Yes|Yes|No|
+|Data|Yes|No|Yes|
+|Special arrangement|Yes|Yes|No|
+
+4.Notification unit
+| |Input unit|Wrapping unit|Rotating unit|
+|-|----------|-------------|-------------|
+|Material|No|No|No|
+|Energy|Yes|Yes|No|
+|Data|No|No|Yes|
+|Special arrangement|No|Yes|Yes|
