@@ -16,3 +16,8 @@
 ### Circuit diagram
 ![](https://github.com/khushwanth7/Repo-05/blob/master/Circuits%20Start%20Simulating%20_%20Tinkercad%20-%20Google%20Chrome%2016-10-2019%2022_54_30%20(2).png?raw=true)
 
+## Sub system 3
+### Flow chart
+
+
+
