@@ -12,3 +12,6 @@
 ## Sub system 2
 ### Flow chart
 
+![](https://github.com/khushwanth7/Repo-05/blob/master/Presentation2%20-%20PowerPoint%2009-11-2019%2007_52_52%20(2).png?raw=true)
+### Circuit diagram
+
