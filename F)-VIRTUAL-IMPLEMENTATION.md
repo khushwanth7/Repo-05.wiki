@@ -22,6 +22,8 @@
 ![](https://github.com/khushwanth7/Repo-05/blob/master/Presentation3%20-%20PowerPoint%2009-11-2019%2008_02_51%20(2).png?raw=true)
 ## Sub system 4
 ### Flow chart
+![](https://github.com/khushwanth7/Repo-05/blob/master/Presentation4%20-%20PowerPoint%2009-11-2019%2008_10_47%20(2).png?raw=true)
+### Circuit diagram
 
 
 
