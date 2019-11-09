@@ -24,7 +24,6 @@
 ### Flow chart
 ![](https://github.com/khushwanth7/Repo-05/blob/master/Presentation4%20-%20PowerPoint%2009-11-2019%2008_10_47%20(2).png?raw=true)
 ### Circuit diagram
-
-
+![](https://github.com/khushwanth7/Repo-05/blob/master/notification.png?raw=true)
 
 
