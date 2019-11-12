@@ -33,11 +33,11 @@
 |2|Dc motors|	-|100rpm|	1|	
 |3|Wire packs|	-|M/F and M/M|5||	
 |4|Bread board|	-|Half  size|1|	|
-|5|Rotating disc|Arylic sheet|4mm thickness|Laser cutting|
+|5|Rotating disc|Arylic sheet|4mm thickness||Laser cutting|
 |6|Body panel|Wooden plank|10mm thickness||		
 |7|Plastic roll holder|	Pvc pipe|1 inches in diameter and of length 10cm|1||	
 |8|Nuts and bolts|-|M5 bolts of 20mm|15||	
-|9|Grippers|rubber	½ inches|4||	
+|9|Grippers|-|rubber	½ inches|4||	
 |10|Washers|-|4mm|15|	|
 |11|Led light|-|		3|	|
 |12|Battery|-|12V|1||	
